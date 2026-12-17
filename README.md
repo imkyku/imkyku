@@ -4,7 +4,7 @@
  ![Discord](https://discord.c99.nl/widget/theme-4/711989851662319657.png)
 
 ## 📊 | Stats
-  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="DenverCoder1's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=imkyku&theme=radical&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1624" height="175px"/></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="imkyku's Github Stats" src="https://vercel.app" height="175px"/></a>
 
 ## 🚀 | Technologies
  ![Discord](https://img.shields.io/badge/Discord-5865F2?logo=Discord&logoColor=white)
