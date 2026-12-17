@@ -25,7 +25,10 @@
  ![PyCharm](https://img.shields.io/badge/-PyCharm-green?logo=PyCharm&logoColor=white)
  ![Git](https://img.shields.io/badge/Git-F05032?logo=Git&logoColor=white)
  ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=white)
- ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=Linux&logoColor=white)
+ ![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white)
  ![MongoDB](https://img.shields.io/badge/MongoDB-%23000000.svg?style=flat&logo=mongodb&logoColor=0ec942)
- 
+ ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+ ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+ ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
 
